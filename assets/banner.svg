@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0d0f22"/><stop offset="100%" stop-color="#060712"/>
+    </linearGradient>
+    <path id="in1" d="M 200 60 L 500 140"/>
+    <path id="in2" d="M 500 60 L 500 140"/>
+    <path id="in3" d="M 800 60 L 500 140"/>
+    <path id="out1" d="M 500 140 L 200 220"/>
+    <path id="out2" d="M 500 140 L 500 220"/>
+    <path id="out3" d="M 500 140 L 800 220"/>
+  </defs>
+  <rect width="1000" height="280" rx="16" fill="url(#bg)" stroke="#232a55"/>
+
+  <text x="60" y="42" font-family="'Segoe UI',sans-serif" font-size="22" font-weight="800" fill="#ffb347">ArtCraft MCP Unified Router</text>
+
+  <!-- clients -->
+  <g font-family="'Segoe UI',sans-serif" text-anchor="middle" font-size="13" font-weight="600">
+    <g><rect x="145" y="42" width="110" height="34" rx="10" fill="#12233d" stroke="#5ad0ff"/><text x="200" y="64" fill="#9ddcff">ChatGPT</text></g>
+    <g><rect x="445" y="42" width="110" height="34" rx="10" fill="#2a1d12" stroke="#ffb347"/><text x="500" y="64" fill="#ffd9a3">Claude</text></g>
+    <g><rect x="745" y="42" width="110" height="34" rx="10" fill="#1d1530" stroke="#8b7bff"/><text x="800" y="64" fill="#c3b8ff">OpenCode</text></g>
+  </g>
+
+  <!-- router hub -->
+  <g transform="translate(500,140)">
+    <circle r="34" fill="#151a38" stroke="#ffb347" stroke-width="2">
+      <animate attributeName="stroke-opacity" values="1;.35;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="44" fill="none" stroke="#ffb347" stroke-width="1" opacity=".3">
+      <animate attributeName="r" values="38;50;38" dur="1.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".4;0;.4" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text y="-2" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="12" font-weight="700" fill="#ffb347">MCP</text>
+    <text y="13" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="10" fill="#9aa3c7">router</text>
+  </g>
+
+  <!-- apps -->
+  <g font-family="'Segoe UI',sans-serif" text-anchor="middle" font-size="13" font-weight="600">
+    <g><rect x="145" y="204" width="110" height="34" rx="10" fill="#12291f" stroke="#4ade80"/><text x="200" y="226" fill="#a3e8c0">GridCraft</text></g>
+    <g><rect x="445" y="204" width="110" height="34" rx="10" fill="#2a1220" stroke="#ff6b81"/><text x="500" y="226" fill="#ffb3c2">DeckCraft</text></g>
+    <g><rect x="745" y="204" width="110" height="34" rx="10" fill="#101d33" stroke="#7fb3ff"/><text x="800" y="226" fill="#a8ccff">CADCraft</text></g>
+  </g>
+
+  <!-- wires -->
+  <g stroke="#2a3160" stroke-width="1.5" fill="none">
+    <use href="#in1"/><use href="#in2"/><use href="#in3"/><use href="#out1"/><use href="#out2"/><use href="#out3"/>
+  </g>
+
+  <!-- packets -->
+  <circle r="4" fill="#5ad0ff"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#in1"/></animateMotion></circle>
+  <circle r="4" fill="#ffb347"><animateMotion dur="1.4s" begin="0.4s" repeatCount="indefinite"><mpath href="#in2"/></animateMotion></circle>
+  <circle r="4" fill="#8b7bff"><animateMotion dur="1.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#in3"/></animateMotion></circle>
+  <circle r="4" fill="#4ade80"><animateMotion dur="1.4s" begin="0.2s" repeatCount="indefinite"><mpath href="#out1"/></animateMotion></circle>
+  <circle r="4" fill="#ff6b81"><animateMotion dur="1.4s" begin="0.6s" repeatCount="indefinite"><mpath href="#out2"/></animateMotion></circle>
+  <circle r="4" fill="#7fb3ff"><animateMotion dur="1.4s" begin="1s" repeatCount="indefinite"><mpath href="#out3"/></animateMotion></circle>
+</svg>

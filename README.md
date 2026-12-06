@@ -1,3 +1,7 @@
+<div align="center">
+<img src="assets/banner.svg" alt="ArtCraft MCP Unified Router — packets flowing between AI clients, the router hub, and desktop apps" width="100%"/>
+</div>
+
 # ArtCraft MCP Unified Router
 
 > **Restored V11 release:** The full Windows launcher and unified router from the original V11 archive have been restored. The launcher includes GUI launching in control mode, app selection, port checks, tunnel configuration and management, dashboard, and logging. Windows integration still requires testing on your PC. See [RESTORATION_NOTES.md](RESTORATION_NOTES.md).
